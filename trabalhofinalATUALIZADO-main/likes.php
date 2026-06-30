@@ -16,7 +16,7 @@ if (!$noticia_id) {
     exit;
 }
 
-// Verifica se já curtiu
+// Verifica se curtiu
 $check = $conn->query("SELECT id FROM likes_noticia WHERE noticia_id = $noticia_id AND usuario_id = $usuario_id");
 
 if ($check->num_rows > 0) {
